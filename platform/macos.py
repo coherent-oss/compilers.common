@@ -9,7 +9,7 @@ import sysconfig
 from collections.abc import Mapping
 from typing import TypeVar
 
-from ..errors import PlatformError
+from compilers.errors import PlatformError
 
 _MappingT = TypeVar("_MappingT", bound=Mapping)
 
